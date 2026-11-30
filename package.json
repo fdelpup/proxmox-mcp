@@ -1,0 +1,38 @@
+{
+  "name": "proxmox-mcp",
+  "version": "0.2.0",
+  "description": "Read-only Model Context Protocol server for auditing Proxmox VE over STDIO",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fdelpup/proxmox-mcp.git"
+  },
+  "homepage": "https://github.com/fdelpup/proxmox-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/fdelpup/proxmox-mcp/issues"
+  },
+  "keywords": [
+    "proxmox",
+    "mcp",
+    "audit",
+    "read-only"
+  ],
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "test": "npm run build && node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "2.4.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.1",
+    "typescript": "5.9.3"
+  }
+}
